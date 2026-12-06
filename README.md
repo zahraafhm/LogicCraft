@@ -8,6 +8,12 @@
 ![Version](https://img.shields.io/badge/Version-3.0-blue)
 ![Status](https://img.shields.io/badge/Status-UAS-success)
 
+## 🌐 Live Demo
+
+🚀 [Buka Website LogicCraft](https://zahraafhm.github.io/LogicCraft/)
+
+Belajar algoritma dan percabangan bersama Ruru!
+
 ## 🌌 Tentang LogicCraft
 
 LogicCraft merupakan media pembelajaran interaktif berbasis website yang dikembangkan untuk membantu siswa SMP kelas VIII memahami konsep algoritma, flowchart, dan logika percabangan.
